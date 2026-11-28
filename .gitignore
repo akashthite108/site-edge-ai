@@ -1,0 +1,7 @@
+﻿venv/
+__pycache__/
+*.pyc
+retail_dataset/
+site_dataset/
+real_photos/
+*.pth
